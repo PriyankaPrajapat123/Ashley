@@ -1,0 +1,72 @@
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  flex-direction: column;
+}
+
+
+
+.word {
+  opacity: 0;
+  transform: translateY(20px);
+  display: inline-block;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.delay1 { animation-delay: 0.2s; }
+.delay2 { animation-delay: 0.8s; }
+.delay3 { animation-delay: 1.4s; }
+
+.bold { font-weight: 700; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Orange block animation */
+.orangeBlock {
+  background: orange;
+  height: 40px;
+
+ 
+  overflow: hidden;
+  white-space: nowrap; 
+  width: 0; 
+  text-align: left; /* ensures text stays at the start */
+  display: inline-block; /* allows width animation */
+  animation: expandWidth 2s ease forwards;
+}
+
+@keyframes expandWidth {
+  from {
+   
+    width: 0;
+  }
+  to {
+    
+    width: 200px; /* expands to desired width */
+  }
+}
+
+
+.text{
+    font-weight: 300;
+}
+
+.showText {
+     font-weight: 300;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 1s ease, transform 1s ease;
+}

@@ -1,0 +1,38 @@
+.cardBox {
+    display: block;
+    overflow: hidden;
+    position: relative;
+    border: solid 1px rgb(229, 229, 229);
+    padding: 60px;
+    transition: 0.4s cubic-bezier(0, 0, 0.3642, 1);
+}
+.cardBox:hover {
+    background-color: rgb(255, 152, 0);
+}
+.servicelist{
+    margin-bottom: 30px;
+    color: black;
+    padding: 0px;
+}
+.servicelist li {
+    border-bottom: solid 1px rgba(255, 255, 255, 0.1);
+    list-style-type: none;
+    padding: 15px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 500;
+    font-size: 12px;
+}
+.servicelist li {
+    border-bottom: solid 1px rgba(0, 0, 0, 0.1);
+}
+.servicelist li:first-child {
+    border-top: solid 1px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 767px){
+.cardBox {   
+    padding: 20px;
+}
+
+}

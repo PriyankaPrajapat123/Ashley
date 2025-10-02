@@ -1,0 +1,424 @@
+/*hero section*/
+.heroSection {
+  background-color: #000; /* Black background */
+  min-height: 100vh;
+  color: #fff;
+  padding-top: 80px;
+}
+.heroContent {
+  width: 100%;
+  padding-bottom: 120px;
+  position: relative;
+}
+.heroHeading {
+  margin-bottom: 60px;
+}
+
+.heroContent .description {
+  margin-bottom: 60px;
+  color: rgba(255, 255, 255, 0.4);
+}
+.arrowplace {
+  cursor: pointer;
+
+  display: inline-flex;
+  color: rgba(255, 255, 255, 0.9);
+  align-items: center;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+.arrowplace svg {
+  margin-left: 15px;
+}
+.circletext .circularText {
+  transform: scale(2);
+  width: 140px;
+  height: 140px;
+}
+.circletext a {
+  padding: 15px;
+  position: absolute;
+  height: 70px;
+  width: 70px;
+}
+
+.circletext {
+  position: absolute;
+  right: 0;
+  bottom: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 140px;
+  height: 140px;
+}
+.circularText g {
+  animation: rotateText 15s linear infinite;
+  transform-origin: 150px 150px; /* center of circle */
+}
+
+@keyframes rotateText {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
+.teamSection {
+  display: grid;
+  justify-content: space-between;
+  grid-template-columns: 1fr 1fr;
+  padding: 80px 100px;
+  background: #fff;
+  gap: 50px;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.ctaBtn {
+  padding: 12px 25px;
+  background: orange;
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.ctaBtn:hover {
+  background: #ff9900;
+}
+
+.memberCard {
+  text-align: center;
+  position: relative;
+}
+.memberCard .imageWrapper:first-child {
+  margin-bottom: 30px;
+}
+.imageWrapper {
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.memberCard::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  width: 0;
+  background-color: rgb(255, 152, 0);
+  -webkit-transition: 0.6s cubic-bezier(0, 0, 0.3642, 1);
+  transition: 0.6s cubic-bezier(0, 0, 0.3642, 1);
+}
+.memberCard:hover:after {
+  width: 100%;
+}
+.memberImage {
+  transition: transform 0.4s ease;
+  object-fit: cover;
+}
+
+.imageWrapper:hover .memberImage {
+  transform: scale(1.05);
+}
+
+.socialOverlay {
+  opacity: 0;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.8);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 60px 30px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+ 
+  flex-direction: column;
+  
+  justify-content: flex-end;
+  pointer-events: none;
+  transition: 0.6s cubic-bezier(0, 0, 0.3642, 1);
+}
+
+.imageWrapper:hover .socialOverlay {
+  opacity: 1;
+}
+
+.socialOverlay a {
+  color: rgb(255, 255, 255);
+  -webkit-transition: 0.2s cubic-bezier(0, 0, 0.3642, 1);
+  transition: 0.2s cubic-bezier(0, 0, 0.3642, 1);
+}
+
+.socialOverlay a:hover {
+  background: orange;
+  color: #000;
+}
+
+.membername {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 20px;
+  line-height: 150%;
+  margin-bottom: 5px;
+}
+
+.role {
+  cursor: pointer;
+
+  display: inline-flex;
+  color: rgba(255, 255, 255, 0.4);
+
+  align-items: center;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+.socialIcons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+.teamRow {
+  margin-bottom: 30px;
+}
+
+.agencyheading {
+  font-size: 15px;
+  height: 30px;
+  margin-bottom: 30px;
+}
+/*testimonials section*/
+.testimonialSection {
+  text-align: center;
+  padding: 120px 20px;
+  background: #f9f9f9;
+}
+
+.avatarWrapper {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 3px;
+}
+.avatarWrapper .avatar:nth-child(even) {
+  margin-top: 30px;
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.active {
+  border-color: #ff9800;
+  transform: scale(1.1);
+}
+
+.testimonialContent {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.testimonialBox {
+  position: relative;
+}
+
+.quote {
+  display: block;
+  margin: 0 auto;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 15px;
+}
+.quote svg {
+  color: rgb(255, 152, 0);
+}
+
+.testimonialRole {
+  display: block;
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.navButtons {
+  justify-content: space-between;
+  width: 90%;
+  display: flex;
+  position: absolute;
+  top: 160px;
+  left: 50px;
+}
+
+.navBtn {
+  border: none;
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  background-color: rgb(229, 229, 229);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.4s cubic-bezier(0, 0, 0.3642, 1);
+  display: flex;
+}
+.prevBtn {
+  transform: rotate(180deg);
+}
+.navBtn:hover {
+  background: #ff9800;
+  color: white;
+}
+
+/*slider*/
+
+.slider {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  background: #f9f9f9;
+  padding-bottom: 120px;
+}
+
+.slideTrack {
+  display: flex;
+  width: calc(200px * 12); /* (image width * number of images * 2) */
+  animation: scroll 20s linear infinite;
+}
+
+.slide {
+  width: 200px;
+  margin: 0 10px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.teamName {
+  font-size: 20px;
+  line-height: 150%;
+  margin-bottom: 10px;
+}
+.testimonialRole {
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+.testimonialText {
+  font-size: 22px;
+  line-height: 180%;
+}
+
+/*serviceSection*/
+
+.sliderWrapper {
+  margin: auto;
+  max-width: 600px;
+  overflow: hidden;
+}
+
+.sliderContainer {
+  display: flex;
+  transition: transform 0.6s ease-in-out; /* smooth slide */
+  width: 100%;
+}
+
+.testslide {
+  min-width: 100%; /* each slide takes full width */
+  flex-shrink: 0;
+  text-align: center;
+  width: 600px;
+}
+
+/* Responsive Styles */
+@media (max-width: 991px) {
+  .memberImage {
+    width: 100%;
+    height: 100%;
+  }
+
+  .testimonialSection {
+    padding: 60px 20px;
+  }
+  .navButtons {
+    top: 30px;
+  }
+}
+@media (max-width: 767px) {
+  .heroHeading {
+    margin-bottom: 40px;
+  }
+  .circletext {
+    bottom: 18px;
+  }
+  .memberImage {
+    height: auto;
+  }
+  .testimonialSection {
+    padding: 60px 10px;
+  }
+   .navButtons {
+  left: 0;
+  width: 100%;
+  }
+  .testslide {
+  width: 300px;
+}
+.sliderWrapper {
+  max-width: 360px;
+}
+.testimonialText {
+  font-size: 18px;
+  line-height: 120%;
+}
+.slide {
+  width: 150px;
+}
+}

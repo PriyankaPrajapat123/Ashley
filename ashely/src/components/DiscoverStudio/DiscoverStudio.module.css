@@ -1,0 +1,111 @@
+.blackText {
+  color: #000;
+}
+
+.grayText {
+  font-weight: 100;
+}
+
+.aboutquote {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+.aboutquote .avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  position: relative;
+}
+.aboutquote .avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.aboutquote .avatar:after {
+  content: ' " ';
+  color: rgb(0, 0, 0);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: rgb(255, 152, 0);
+  position: absolute;
+  bottom: 0;
+  right: 0;
+
+  display: flex;
+  padding-top: 12px;
+
+  justify-content: center;
+  font-size: 36px;
+}
+.authorInfo {
+  padding-left: 30px;
+  width: calc(100% - 90px);
+}
+.authorInfo h6 {
+  color: rgb(0, 0, 0);
+  font-weight: 500;
+}
+.millinesplace {
+  opacity: 1;
+  margin-top: 0;
+
+  transition: 0.6s;
+
+  transition-delay: 0.3s;
+}
+.milaboutphoto .millinesplace {
+position: absolute;
+    top: 460px;
+    left: 45%;
+}
+.millinesplace .millines {
+  opacity: 0.05;
+  pointer-events: none;
+}
+.millinesplace .millines .milmove {
+  animation: move 10s linear infinite;
+}
+.millinesplace .millines path,
+.millinesplace .millines rect,
+.millinesplace .millines line {
+  stroke: rgb(0, 0, 0);
+}
+.milimgframe {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding-bottom: 140%;
+}
+.milimgframe img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+
+
+/* Responsive */
+@media (max-width: 991px) {
+ .milimgframe img{
+  height: 400px;
+  object-fit: cover;
+ } 
+
+.milimgframe {
+  padding-bottom: 60%;
+}
+}
+@media (max-width: 767px){
+.millinesplace{
+  display: none;
+}
+
+}

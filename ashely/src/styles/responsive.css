@@ -1,0 +1,117 @@
+@media (max-width: 1024px){
+
+.mil-p-120-120 {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+}
+
+@media (max-width: 991px){
+h1, .mil-h1 {
+    font-size: 60px;
+}
+.text-86 {
+    font-size: 40px;
+}
+.text-68, h2, .mil-h2 {
+    font-size: 40px;
+}
+.mb-120 {
+    margin-bottom: 70px !important;
+}
+.mil-p-120-30 {
+    padding-top: 80px !important;
+}
+.mb-60 {
+    margin-bottom: 40px !important;
+}
+.mb-30 {
+    margin-bottom: 20px !important;
+}
+.mil-p-120-60 {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.contacthero {
+ 
+    padding-bottom: 80px;
+}
+}
+
+@media (max-width: 767px){
+  h1, .mil-h1 {
+    font-size: 40px;
+}
+.mb-90 {
+    margin-bottom: 50px !important;
+}
+.mb-60 {
+    margin-bottom: 30px !important;
+}
+.mb-30 {
+    margin-bottom: 20px !important;
+}
+.mb-120 {
+    margin-bottom: 50px !important;
+}
+.pt-120 {
+    padding-top: 60px !important;
+}
+.mil-p-120-90 {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.mil-p-120-120 {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.text-86, .text-68, h2, .mil-h2 {
+    font-size: 38px;
+}
+.text-42 {
+    font-size: 34px !important;
+}
+
+
+.footer-form {
+    height: 64px;
+    margin-bottom: 30px;
+}
+.footer-input {
+    padding: 0 0 0 20px;
+   
+}
+.mil-frame{
+    padding: 0px;
+}
+.navbarContent {
+    background: black;
+    padding: 20px 10px;
+}
+.navbar .mil-frame-bottom {
+    padding: 0px 10px;
+}
+.logo-black{
+    color: white;
+}
+.toggle-black,.toggle-black::after,.toggle-black::before {
+  background-color: white !important;
+}
+.contacthero {
+    padding-bottom: 40px;
+}
+.mil-pagination-btn {
+    margin-right: 0px;
+}
+blockquote {
+    padding: 20px;
+}
+.breadcrumbs {
+    flex-wrap: wrap;
+}
+.accordion-button {
+    margin-bottom: 20px;
+}
+}
